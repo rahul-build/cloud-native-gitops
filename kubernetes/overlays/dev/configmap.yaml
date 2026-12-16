@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+  namespace: cloud-native
+data:
+  POSTGRES_DB: cloudnative
+  DB_HOST: postgres
+  DB_PORT: "5432"

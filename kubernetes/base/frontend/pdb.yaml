@@ -1,0 +1,15 @@
+
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: frontend-pdb
+  namespace: cloud-native
+  labels:
+    app.kubernetes.io/name: frontend
+    app.kubernetes.io/component: frontend
+    app.kubernetes.io/part-of: cloud-native-platform
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: frontend

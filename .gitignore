@@ -1,0 +1,5 @@
+# Local Kubernetes secrets
+kubernetes/overlays/dev/postgres-secret.yaml
+
+# Local container image archive
+postgres-18.tar
