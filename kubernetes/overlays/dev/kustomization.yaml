@@ -7,5 +7,4 @@ namespace: cloud-native
 resources:
   - ../../base
   - configmap.yaml
-  - postgres-secret.yaml
   - frontend-route.yaml
